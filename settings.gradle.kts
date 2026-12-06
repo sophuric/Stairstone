@@ -7,4 +7,4 @@ pluginManagement {
     }
 }
 
-rootProject.name = "stairstone"
+rootProject.name = "Stairstone"
